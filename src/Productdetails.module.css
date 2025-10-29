@@ -1,0 +1,21 @@
+.container {
+  display: flex;
+  justify-content: space-around;  
+  column-gap: 20px;
+  row-gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 2em;
+}
+
+.cards {
+  border-radius: 20px;
+  padding: 10px;
+  background-color: aliceblue;
+  text-align: center;
+  width: 400px;
+}
+
+.load {
+  text-align: center;
+  background-color: aliceblue;
+}
